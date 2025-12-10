@@ -36,7 +36,7 @@ README.md
 
 ## ▶️ How to Run the Project
 
-git clone https://github.com/yourusername/student-dbms.git  
+git clone [https://github.com/yourusername/student-dbms.git  ](https://github.com/sahils281/Student-Database_Management-System)
 cd student-dbms  
 pip install -r requirements.txt  
 python Frontend/frontendp.py
